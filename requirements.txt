@@ -1,0 +1,36 @@
+# ============================================================================
+# homework3 - Python 依赖
+# Version: 1.0.0
+# ============================================================================
+
+# Web 框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# 数据验证
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# HTTP 客户端
+httpx==0.26.0
+
+# 流式响应
+sse-starlette==1.8.2
+
+# 文件处理
+aiofiles==23.2.1
+
+# 日志
+loguru==0.7.2
+
+# 工具（可选）
+python-dotenv==1.0.0
+
+# 内置工具依赖（Builtin Tools）
+PyPDF2==3.0.1           # PDF 文件读取
+openpyxl==3.1.2         # Excel 文件处理
+python-docx==1.1.0      # Word 文件处理
+reportlab==4.0.7        # PDF 生成
+markdown2==2.4.12       # Markdown 解析
+textract==1.6.3         # 旧版 .doc 文件读取（可选，需要系统依赖 antiword）

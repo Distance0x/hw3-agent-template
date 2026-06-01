@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="homework3 agent">
+  <defs>
+    <linearGradient id="body" x1="12" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#07131f"/>
+  <path d="M32 9v7" stroke="#a7f3d0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="7" r="4" fill="#facc15"/>
+  <rect x="12" y="17" width="40" height="34" rx="12" fill="url(#body)"/>
+  <rect x="18" y="26" width="28" height="13" rx="6.5" fill="#ecfeff"/>
+  <circle cx="26" cy="32.5" r="3" fill="#0f172a"/>
+  <circle cx="38" cy="32.5" r="3" fill="#0f172a"/>
+  <path d="M25 44h14" stroke="#ecfeff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M8 31h6M50 31h6" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round"/>
+</svg>
